@@ -23,7 +23,7 @@ Why this project matters:
 | `Bassac_01_ori.csv` | ITC / IRD DataSuds (Koh Thum) | 15-min → Daily mean (`2020–2024`) | Primary target (tidal noise removed) |
 | `dhrw_water_level_2020_2026.csv` | DHRW / MOWRAM Cambodia (`Koh_Khel`) | Daily 07:00 (`2020–2026`) | Extended target (`2024–2026`, calibrated via `2020–2023` overlap `r = 0.9957`) |
 | `glofas_discharge_phnompenh.csv` | Copernicus GloFAS via Open-Meteo | Daily (`2020–2026`) | Upstream Mekong discharge (`m³/s`) ~55 km north |
-| `POWER_Point_Daily_...csv` | NASA POWER (`PRECTOTCORR`, `11.05°N, 105.07°E`) | Daily (`2020–2026`) | Local daily rainfall (`mm/day`) |
+| `POWER_Point_Daily_20200602_20261122_011d05N_105d07E_UTC.csv` | NASA POWER (`PRECTOTCORR`, `11.05°N, 105.07°E`) | Daily (`2020–2026`) | Local daily rainfall (`mm/day`) |
 
 ---
 
