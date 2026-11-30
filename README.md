@@ -12,7 +12,7 @@ Why this project matters:
 1. **Agricultural Timing:** Farmers in Kandal rely on knowing tomorrow's river height to schedule rice planting, irrigation pumping, and harvesting.
 2. **Flood Early Warning:** Even 1 day of advance warning during rapid `Sep–Oct` monsoon rises helps communities protect crops, boats, and low-lying roads.
 3. **Changing River Regime:** Upstream dams and shifting monsoon patterns make static historical calendar averages unreliable.
-4. **Beating `tomorrow = today`:** While `tomorrow = today` (`NaiveBaseline`) looks decent on calm days (`5.82 cm` MAE), it fails badly on fast-changing flood days (`17.68 cm` MAE). Our **Ridge Regression** model cuts overall error by **`36.19%`** (`3.72 cm`) and fast-change error by **`44.6%`** (`9.80 cm`).
+4. **Beating `tomorrow = today`:** While `tomorrow = today` (`NaiveBaseline`) looks decent on calm days (`5.17 cm` MAE), it fails badly on fast-changing flood days (`18.18 cm` MAE). Our **Standardized Ridge Regression (`alpha = 1.0`)** model cuts overall error by **`37.38%`** (`3.23 cm`) and fast-change error by **`48.7%`** (`9.32 cm`).
 
 ---
 
@@ -49,7 +49,7 @@ All 10 features use **only data from today (`t`) or earlier** to prevent future 
 
 | Model | MAE (m) | RMSE (m) | R² | Gain vs. Naive | Fast-Change Days MAE (`n=52`) |
 |---|---|---|---|---|---|
-| **Ridge Regression** | **0.03189** | **0.05219** | **0.99915** | **+38.27%** | **9.53 cm** |
+| **Ridge (Standardized, `alpha=1.0`)** | **0.03234** | **0.05290** | **0.99912** | **+37.38%** | **9.32 cm** |
 | **NaiveBaseline (`WL_next = WL`)** | 0.05165 | 0.08188 | 0.99790 | 0.00% | 18.18 cm |
 | **RandomForest** | 0.05518 | 0.09255 | 0.99732 | -6.83% | 12.16 cm |
 | **XGBoost** | 0.05542 | 0.09409 | 0.99723 | -7.29% | 10.59 cm |
